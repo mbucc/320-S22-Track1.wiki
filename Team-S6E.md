@@ -1,4 +1,4 @@
-Team Members and Github ID's:
+Team Members and Github ID's:/
 GC Wang (Project Manager) - 
 Andrei Treil (Team Leader - 
 Aaron Xu (Secretary) - xu-aaron-umass
