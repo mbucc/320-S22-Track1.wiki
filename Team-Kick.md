@@ -1,11 +1,11 @@
 Michael Barba (Team Leader) - mvbarba
 
-Maggie Kenslea (Secretary) - 
+Maggie Kenslea (Secretary) - maggiekenz
 
-Meg Kaki (Integration Liaison) - 
+Meg Kaki (Integration Liaison) - megk105
 
-Mostafa Kamal (Customer Liaiason) - 
+Mostafa Kamal (Customer Liaiason) - MostafaK2
 
-Ronit Patel - 
+Ronit Patel - rnpatel99
 
-Long Nguyen - 
+Long Nguyen - NvLong01
