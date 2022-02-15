@@ -1,7 +1,7 @@
 # Team Goose Members and Github IDs
 Vinisha Dhuleshia (Project manager) - vinishadhuleshia
 
-Eugene Mak (Team Leader) - 
+Eugene Mak (Team Leader) - eugene-y-mak
 
 Isaac Gebrewolde (Secretary) - isaacmillg
 
@@ -11,4 +11,4 @@ Ameya Jain (Integration Liason) - ameya-jain
 
 Junzhu Li - 
 
-Kevin Lin - 
+Kevin Lin - klin17
