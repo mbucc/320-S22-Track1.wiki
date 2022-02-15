@@ -1,5 +1,5 @@
 # Team Goose Members and Github IDs
-Vinisha Dhuleshia (Project manager) -
+Vinisha Dhuleshia (Project manager) - vinishadhuleshia
 
 Eugene Mak (Team Leader) - 
 
