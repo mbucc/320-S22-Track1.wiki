@@ -1,6 +1,6 @@
 Gabrielle Albrecht (Project manager) - kimikohi
 
-Lo (Team Leader) - 
+Lo Hazarika (Team Leader) - 
 
 Wilson Neira & Hayden Tierney (Secretary) - wilsonnexus
 
