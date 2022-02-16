@@ -1,4 +1,4 @@
-```diff -# Team Goose Members and Github IDs-
+```diff - # Team Goose Members and Github IDs-
 Vinisha Dhuleshia (Project manager) - vinishadhuleshia
 
 Eugene Mak (Team Leader) - eugene-y-mak
