@@ -6,4 +6,4 @@ Wilson Neira & Hayden Tierney (Secretary) - wilsonnexus
 
 Shinju Zhang (Customer Liason) - shinjuzhang
 
-Maria Liu (Integration Liason) - 
+Maria Liu (Integration Liason) - MariaLiu20
