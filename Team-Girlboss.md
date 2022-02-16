@@ -4,6 +4,6 @@ Lo Hazarika (Team Leader) -
 
 Wilson Neira & Hayden Tierney (Secretary) - wilsonnexus
 
-Shinju Zhang (Customer Liason) - 
+Shinju Zhang (Customer Liason) - shinjuzhang
 
 Maria Liu (Integration Liason) - 
