@@ -1,5 +1,7 @@
 # Team Roles & GitHub IDs
 
+```diff - Red- ...
+
 Gabrielle Albrecht (Project manager) - kimikohi
 
 Lo Hazarika (Team Leader) - 
