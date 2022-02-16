@@ -2,7 +2,6 @@
 
 ```diff 
 - Red- 
-...
 
 Gabrielle Albrecht (Project manager) - kimikohi
 
