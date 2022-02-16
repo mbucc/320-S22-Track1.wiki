@@ -1,3 +1,10 @@
+```diff
++ Green
+- Red
+! Orange
+@@ Pink @@
+# Gray
+...
 # Team Goose Members and Github IDs
 Vinisha Dhuleshia (Project manager) - vinishadhuleshia
 
