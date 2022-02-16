@@ -1,7 +1,5 @@
-# Team Roles & GitHub IDs
-
 ```diff 
-- Red- 
+- # Team Roles & GitHub IDs -
 
 Gabrielle Albrecht (Project manager) - kimikohi
 
