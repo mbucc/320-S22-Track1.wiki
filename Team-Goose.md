@@ -10,6 +10,6 @@ Srija Nagireddy (Customer Liason) - srijanagireddy
 
 Ameya Jain (Integration Liason) - ameya-jain
 
-Junzhu Li - 
+Junzhu Li - junzhulii
 
 Kevin Lin - klin17
