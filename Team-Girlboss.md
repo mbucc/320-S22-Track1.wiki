@@ -5,7 +5,7 @@ Gabrielle Albrecht (Project manager) - kimikohi
 
 Lo Hazarika (Team Leader) - 
 
-Wilson Neira & Hayden Tierney (Secretary) - wilsonnexus
+Wilson Neira & Hayden Tierney (Secretary) - wilsonnexus & purplexus22
 
 Shinju Zhang (Customer Liason) - shinjuzhang
 
