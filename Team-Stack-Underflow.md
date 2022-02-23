@@ -9,3 +9,7 @@ Advait Sharma (Secretary): advaitsharma7
 Evan Gao (Integration Liason): EvanGao0815
 
 Shreya Mishra (Team Member): Shreya1717
+
+Dan Le (Customer Liaison): hieudan225
+
+Rudra Gopal (Team Member): 
