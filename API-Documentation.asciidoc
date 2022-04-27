@@ -1,5 +1,5 @@
 User {\
-   user: string\
+user: string\
    token: string\
    error: string\
 }\
