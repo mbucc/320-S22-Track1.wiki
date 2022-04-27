@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/71150301/165596868-24e87cdc-b7dc-4c3c-ad70-f578506c6d1d.png)
 
 * By clicking on one of the controllers, you can then try it out
-* The following shows how to use the API to run a GET request to log_app_context with the parameter global_instance_id=accounting_server_000001
+* The following shows how to use the API to run a GET request to log_app_context with the parameter global_instance_id=accounting_server_000001. **Note that querying the API via Swagger does not require token authentication. Running actual GET requests does require authentication.**
 
 ![image](https://user-images.githubusercontent.com/71150301/165595946-52d27f4b-a9d2-481f-af4a-2fdc01ecc2ec.png)
 
