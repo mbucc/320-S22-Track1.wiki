@@ -7,7 +7,7 @@
 * Do `./mvnw spring-boot:run` from in the top level of the backend folder.
 
 ## Accessing the Documentation
-* Go to [http://localhost:8080/swagger-ui/index.html#/](http://localhost:8080/swagger-ui/index.html#/) while the API is running
+* Go to [http://localhost:8080/docs](http://localhost:8080/swagger-ui/index.html#/) while the API is running
 * Login with username "admin" and password "admin"
 * You will see an interactive documentation that lets you run API requests and specify parameters intuitively
 * The following shows all possible controllers that can be queried
