@@ -12,7 +12,7 @@
 * You will see an interactive documentation that lets you run API requests and specify parameters intuitively
 * The following shows all possible controllers that can be queried
 
-![image](https://user-images.githubusercontent.com/71150301/165593810-8aeac604-9dd1-44c3-aa54-e1cb1be7cf23.png)
+![image](https://user-images.githubusercontent.com/71150301/165596868-24e87cdc-b7dc-4c3c-ad70-f578506c6d1d.png)
 
 * By clicking on one of the controllers, you can then try it out
 * The following shows how to use the API to run a GET request to log_app_context with the parameter global_instance_id=accounting_server_000001
@@ -31,6 +31,8 @@
 * The following is an example of a successful login using the Postman API platform to run the query.
 
 ![image](https://user-images.githubusercontent.com/71150301/165592949-1650b97e-985f-4448-a261-91122efcb888.png)
+
+* Postman is a website that will automatically generate Node.js code for a given query, hence why I am using that for the sample queries
 
 ## Accessing Data
 * Data is accessed by running a GET request to `http://localhost:8080/api/field_name` where `field_name` where field name is one of the options above.
