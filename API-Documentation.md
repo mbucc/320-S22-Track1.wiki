@@ -1,13 +1,13 @@
-User {/
-   user: string
-   token: string
-   error: string
-}
-Example Response: 
+User {\
+   user: string\
+   token: string\
+   error: string\
+}\
+Example Response: \
 <img width="571" alt="image" src="https://user-images.githubusercontent.com/98424776/165589302-64560bfa-e2d4-40c8-9847-655cd91cdbe7.png">
 
 
-Log Detail {
+Log Detail {\
    globalInstanceId: string
    businessDomain: string
    businessSubdomain: string
