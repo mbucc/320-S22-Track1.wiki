@@ -9,6 +9,19 @@
 ## Accessing the Documentation
 * Go to [http://localhost:8080/swagger-ui/index.html#/](http://localhost:8080/swagger-ui/index.html#/) while the API is running
 * Login with username "admin" and password "admin"
+* You will see an interactive documentation that lets you run API requests and specify parameters intuitively
+* The following shows all possible controllers that can be queried
+
+![image](https://user-images.githubusercontent.com/71150301/165593810-8aeac604-9dd1-44c3-aa54-e1cb1be7cf23.png)
+
+* By clicking on one of the controllers, you can then try it out
+* The following shows how to use the API to run a GET request to log_app_context with the parameter global_instance_id=accounting_server_000001
+
+![image](https://user-images.githubusercontent.com/71150301/165595946-52d27f4b-a9d2-481f-af4a-2fdc01ecc2ec.png)
+
+* Note that swagger gives you the "Request URL" of `http://localhost:8080/api/log_app_context?global_instance_id=accounting_server_000001`
+* If you're on the frontend team, this is the exact URL you would provide an axios request to get the data. **However, you would also need to provide the authentication token when accessing data outside of Swagger.**
+* The process for acquiring and supplying tokens is shown below
 
 # Querying the API
 ## Logging In
@@ -19,6 +32,12 @@
 
 ![image](https://user-images.githubusercontent.com/71150301/165592949-1650b97e-985f-4448-a261-91122efcb888.png)
 
+## Accessing Data
+* Data is accessed by running a GET request to `http://localhost:8080/api/field_name` where `field_name` where field name is one of the options above.
+* In the headers of the GET request, include a header called "Authorization" which holds the token generated during login
+* The following is an example of a successful GET request using the Postman API platform to run the query.
+
+![image](https://user-images.githubusercontent.com/71150301/165594591-d0c121e3-551a-4c5f-9707-94398680fadf.png)
 
 ## Query Parameters
 User {\
