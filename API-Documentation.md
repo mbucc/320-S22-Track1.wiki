@@ -1,4 +1,4 @@
-User {
+User {/
    user: string
    token: string
    error: string
