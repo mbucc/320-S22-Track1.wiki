@@ -52,16 +52,16 @@ Example Response: \
 
 
 **LogDetail** {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;globalInstanceId: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;businessDomain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;businessSubdomain: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;global_instance_id: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_subdomain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;version: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;localInstanceId: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eaiTransactionId: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eaiDomain: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local_instance_id: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_transaction_id: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;hostname: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;application: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eventContext: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event_context: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;component: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sev_info: boolean\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sev_succ: boolean\
@@ -70,10 +70,13 @@ Example Response: \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_low: boolean\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_med: boolean\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_high: boolean\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;creationTime: string ($date-time)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reasoningScope: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reasoning_scope: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;processId: integer\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;categoryName: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;status: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;start: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stop: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;creation_time_start: string ($date-time)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;creation_time_end: string ($date-time)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;activity: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;msg: string\
 }\
@@ -82,49 +85,43 @@ Example Response: \
 
 
 **LogDetailUnique** (all unique values for column; can be used to populate dropdowns) {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_subdomain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_domain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;application: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event_context: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;component: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columnName: string\
 }\
 Example Response: \
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/76840746/167746375-6329a53d-ecb2-4539-a2c7-0686dd26fb2b.JPG">
 
 
 **LogAppContext** {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;globalInstanceId: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;appContextName: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;appContextValue: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;global_instance_id: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;app_context_name: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;app_context_value: string\
 }\
 Example Response: \
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/98424776/165590324-78d57e62-a232-4422-8abc-7b7adfbac654.png">
 
 
 **BusinessProcessLog** {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;application: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;activity: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;publishing_business_domain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_transaction_create_time: string($date-time)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key2_app_context_value: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;global_instance_id: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_transaction_id: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_domain: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;publishing_business_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_process: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_transaction_time_start: string($date-time)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_transaction_time_end: string($date-time)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key1_app_context_name: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key1_app_context_value: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key2_app_context_name: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key2_app_context_value: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;global_instance_id: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;application: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;activity: string\
 }\
 Example Response: \
 <img width="513" alt="image" src="https://user-images.githubusercontent.com/98424776/165590665-1f68d2a7-0ee2-419c-ab4f-ac8cff930703.png">
 
 
 **BusinessProcessLogUnique** (all unique values for column; can be used to populate dropdowns) {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;publishing_business_domain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_domain: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columnName: string\
 }\
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/76840746/167746446-e87ae2bf-8278-49cd-8a65-d4157b5820de.JPG">
 
