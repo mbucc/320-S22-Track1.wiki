@@ -51,7 +51,7 @@ Example Response: \
 <img width="571" alt="image" src="https://user-images.githubusercontent.com/98424776/165589302-64560bfa-e2d4-40c8-9847-655cd91cdbe7.png">
 
 
-**LogDetail **{\
+**LogDetail**{\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;globalInstanceId: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;businessDomain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;businessSubdomain: string\
@@ -81,7 +81,7 @@ Example Response: \
 <img width="610" alt="image" src="https://user-images.githubusercontent.com/98424776/165590032-47163dba-1d66-4bf2-9a8a-0c280502ae4b.png">
 
 
-**LogDetailUnique (all unique values for column; can be used to populate dropdowns)** {\
+**LogDetailUnique** (all unique values for column; can be used to populate dropdowns) {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_subdomain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_domain: string\
@@ -91,7 +91,7 @@ Example Response: \
 }\
 
 
-**LogAppContext **{\
+**LogAppContext** {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;globalInstanceId: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;appContextName: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;appContextValue: string\
@@ -100,7 +100,7 @@ Example Response: \
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/98424776/165590324-78d57e62-a232-4422-8abc-7b7adfbac654.png">
 
 
-**BusinessProcessLog **{\
+**BusinessProcessLog** {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;application: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;activity: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;publishing_business_domain: string\
@@ -119,14 +119,14 @@ Example Response: \
 <img width="513" alt="image" src="https://user-images.githubusercontent.com/98424776/165590665-1f68d2a7-0ee2-419c-ab4f-ac8cff930703.png">
 
 
-**BusinessProcessLogUnique (all unique values for column; can be used to populate dropdowns)**{\
+**BusinessProcessLogUnique** (all unique values for column; can be used to populate dropdowns) {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;publishing_business_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eai_domain: string\
 }\
 
 
-**BusinessProcess **{\
+**BusinessProcess** {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;publishing_business_domain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;business_process: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key1_app_context_name: string\
