@@ -63,8 +63,13 @@ Log Detail {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;application: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eventContext: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;component: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;severity: integer\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority: integer\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sev_info: boolean\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sev_succ: boolean\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sev_warn: boolean\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sev_err: boolean\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_low: boolean\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_med: boolean\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_high: boolean\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;creationTime: string ($date-time)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reasoningScope: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;processId: integer\
