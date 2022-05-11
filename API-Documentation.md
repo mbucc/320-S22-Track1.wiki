@@ -42,7 +42,7 @@
 ![image](https://user-images.githubusercontent.com/71150301/165594591-d0c121e3-551a-4c5f-9707-94398680fadf.png)
 
 ## Query Parameters
-User {\
+**User** {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;user: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;token: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;error: string\
@@ -51,7 +51,7 @@ Example Response: \
 <img width="571" alt="image" src="https://user-images.githubusercontent.com/98424776/165589302-64560bfa-e2d4-40c8-9847-655cd91cdbe7.png">
 
 
-**LogDetail**{\
+**LogDetail** {\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;globalInstanceId: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;businessDomain: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;businessSubdomain: string\
