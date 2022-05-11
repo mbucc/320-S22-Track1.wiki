@@ -71,7 +71,7 @@ Example Response: \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_med: boolean\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority_high: boolean\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reasoning_scope: string\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;processId: integer\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;process_id: integer\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;status: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;start: string\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stop: string\
