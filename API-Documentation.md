@@ -85,7 +85,7 @@ Example Response: \
 
 
 **LogDetailUnique** (all unique values for column; can be used to populate dropdowns) {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columnName: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;column_name: string\
 }\
 Example Response: \
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/76840746/167746375-6329a53d-ecb2-4539-a2c7-0686dd26fb2b.JPG">
@@ -121,7 +121,7 @@ Example Response: \
 
 
 **BusinessProcessLogUnique** (all unique values for column; can be used to populate dropdowns) {\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columnName: string\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;column_name: string\
 }\
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/76840746/167746446-e87ae2bf-8278-49cd-8a65-d4157b5820de.JPG">
 
