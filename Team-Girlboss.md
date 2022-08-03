@@ -3,7 +3,7 @@
 
 Gabrielle Albrecht (Project manager) - kimikohi
 
-Lo Hazarika (Team Leader) - hiimlo
+Lo H. (Team Leader) - hiimlo
 
 Wilson Neira & Hayden Tierney (Secretary) - wilsonnexus & purplexus22
 
